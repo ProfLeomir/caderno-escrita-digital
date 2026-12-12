@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="nib" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#38bdf8" stroke-width="2"/>
+
+  <!-- Grade sutil de caderno -->
+  <g stroke="#334155" stroke-width="1" opacity="0.65">
+    <line x1="16" y1="6" x2="16" y2="58"/>
+    <line x1="32" y1="6" x2="32" y2="58"/>
+    <line x1="48" y1="6" x2="48" y2="58"/>
+    <line x1="6" y1="20" x2="58" y2="20"/>
+    <line x1="6" y1="36" x2="58" y2="36"/>
+    <line x1="6" y1="50" x2="58" y2="50"/>
+  </g>
+
+  <!-- Símbolo Sigma / Matemática -->
+  <path d="M14 17 H30 L20 29 L31 43 H14" fill="none" stroke="#c084fc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Traço fluido feito pela caneta -->
+  <path d="M12 51 Q25 46 37 49" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Caneta / Stylus Wacom inclinada -->
+  <g transform="translate(38, 30) rotate(-38)">
+    <rect x="-4" y="-20" width="8" height="24" rx="2" fill="url(#nib)" stroke="#f8fafc" stroke-width="1.2"/>
+    <polygon points="-4,4 4,4 0,13" fill="#f8fafc"/>
+    <circle cx="0" cy="-14" r="1.4" fill="#0f172a"/>
+  </g>
+</svg>

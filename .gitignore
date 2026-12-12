@@ -1,0 +1,9 @@
+# Configuração local com a URL real do Google Apps Script
+config.js
+
+# Arquivos temporários do sistema/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
